@@ -1,6 +1,6 @@
-Vamos usar este grupo de forma ética e profissional, espero que todos tenhas esses pensamentos, o grupo Whatsapp Bitcoin Investimento é debater idéias sobre o mercado de bitcoin e altcoin, você não está aqui para fazer divulgações para benefício próprio, qualquer atitude que não venha beneficiar o grupo você pode ser banido.
+Vamos usar este grupo de forma ética e profissional, espero que todos tenham esses pensamentos, o grupo Whatsapp Bitcoin Investimento é debater idéias sobre o mercado de bitcoin e altcoin, você não está aqui para fazer divulgações para benefício próprio, qualquer atitude que não venha beneficiar o grupo você pode ser banido.
 
-Educação, não será tolerado xingamentos, ofensas e discussões sem sentido, que fazer isso pode ser banido.
+Educação, não será tolerado xingamentos, ofensas e discussões sem sentido, quem fazer isso pode ser banido.
 
 O que não é permitido:
  - Divulgação de links com referer.
