@@ -1,6 +1,11 @@
-Olá investidores, essas regras são válidas para o grupo Whatsapp e Telegram e para o fórum Bitcoin Investimento.
+Olá investidores, essas regras são válidas para o grupos:
 
-Vamos usar este grupo de forma ética e profissional, espero que todos tenham esses pensamentos, o grupo Whatsapp Bitcoin Investimento é debater idéias sobre o mercado de bitcoin e altcoin, você não está aqui para fazer divulgações para benefício próprio, qualquer atitude que não venha beneficiar o grupo você pode ser banido.
+Whatsapp: Bitcoin Investimento T (assuntos somente de trader)
+Whatsapp: Bitcoin Investimento G (assuntos em geral)
+Telegram: Bitcoin Investimento (assuntos somente de trader)
+Fórum: Bitcoin Investimento (assuntos em geral)
+
+Vamos usar os grupos e fórum de forma ética e profissional, espero que todos tenham esses pensamentos, vamos debater idéias sobre o mercado de bitcoin e altcoin, repeitando o segmento de cada um deles, você não está aqui para fazer divulgações para benefício próprio, qualquer atitude que não venha beneficiar o grupo você pode ser banido.
 
 Educação, não será tolerado xingamentos, ofensas e discussões sem sentido, quem fazer isso pode ser banido.
 
