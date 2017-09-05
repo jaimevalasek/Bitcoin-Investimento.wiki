@@ -1,6 +1,6 @@
 Olá investidores, essas regras são válidas para o grupos:
 
-* Whatsapp: Bitcoin Investimento T (assuntos somente de trader todos os grupos)
+* Whatsapp: Bitcoin Investimento (assuntos somente de trader todos os grupos)
 * Telegram: Bitcoin Investimento Trader (assuntos somente de trader) - https://t.me/BitcoinInvestimento
 * Telegram: Bitcoin Investimento Mineração (assuntos somente de Mineração) - https://t.me/BitcoinInvestimentoMineracao
 * Fórum: Bitcoin Investimento (assuntos em geral)
